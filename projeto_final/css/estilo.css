@@ -1,0 +1,380 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Inter', sans-serif;
+    background: #051932;
+    overflow-x: hidden;
+}
+
+img{
+    max-width: 100%;
+}
+
+a{
+    color: #e6edf3;
+    text-decoration: none;
+}
+
+a:hover{
+    color: #3de0ff;
+}
+
+h1, h3{
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+h2{
+    color: #0066ff;
+    margin-bottom: 20px;
+}
+
+h4{
+    color: #ffffff;
+}
+
+p{
+    line-height: 1.6;
+}
+
+hr{
+    border: 2px solid #071e3d;
+    margin-bottom: 10px;
+}
+
+/*CABEÇALHO*/
+
+#area-cabecalho{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 20px 40px;
+    background: rgba(10, 15, 20, 0.9);
+}
+
+#area-cabecalho .menu{
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+/*ESTRUTURA*/
+
+#principal{
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+#principal-filmes{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 16px;
+}
+
+#principal-filmes .caixa2{
+    border: none;
+}
+
+.caixa, .caixa2{
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 49px;
+    min-width: 0;
+    border: 2px solid #0d2f5c;
+    border-right: none;
+}
+
+.caixa2{
+    border-color: #e900a3;
+    color: white;
+}
+
+.caixa h1, .caixa2 h1{
+    font-size: clamp(40px, 6vw, 84px);
+    line-height: 0.95;
+    margin-bottom: 13px;
+}
+
+.dentrocaixa{
+    color: white;
+    padding: 20px;
+}
+
+.dentrocaixa p{
+    text-align: justify;
+}
+
+#principal2{
+    padding: 40px;
+}
+
+#principal2 h2{
+    color: #aa0000;
+}
+
+#principal-monstros{
+    margin: 0 auto;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    padding: 40px;
+}
+
+#principal-monstros .caixa2{
+    border-color: #ffef13;
+}
+
+/*GODZILLAS GIGANTES*/
+
+.lateral, .lateral2{
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    min-width: 0;
+}
+
+.lateral img, .lateral2 img, .lateral3 img{
+    display: block;
+    max-width: 190%;
+    height: auto;
+    filter: drop-shadow(0 0 28px #62cdff52);
+    margin-right: -40px;
+}
+
+.lateral2 img{
+    filter: drop-shadow(0 0 28px #ff4cd552);
+    margin-right: -20px;
+}
+
+.lateral3 img{
+    filter: drop-shadow(0 0 28px #ffef1352);
+    margin-right: -20px;
+    width: 3000px;
+}
+
+
+/* CAPAS PAG INICIAL E FILMES*/
+
+.capafilme{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.capaconfiguracao{
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+
+}
+
+.capaconfiguracao:hover{
+    transform: translateX(6px);
+}
+
+.capaconfiguracao img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* CARDS história, monstros, filmes*/
+
+.card{
+    background-color: #071e3d;
+    border-left: 2px solid #e900a3;
+    padding: 25px;
+    margin-top: 25px;
+    box-shadow: 0 8px 25px #e900a3;
+    transition: transform 0.3s ease;
+    color: white;
+    scroll-margin-top: 110px;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card:target{
+    border-left-width: 8px;
+}
+
+#principal-monstros .card{
+    box-shadow: 0 8px 25px #e8ff637a;
+    border-color: #ffef13;
+}
+
+/*TRANSFORMAÇÕES*/
+
+
+.transformacoes{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.titulotransformacoes{
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+.configuracao{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #6d0000;
+    border-radius: 3px;
+    overflow: hidden;
+    background-color: transparent;
+    transition: transform 0.3s ease;
+    color: white;
+}
+
+.configuracao:hover{
+    transform: translateY(-5px);
+    filter: drop-shadow(0 0 28px #ff5757c4);
+}
+
+.configuracao img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.configuracao h3{
+    color: #aa0000;
+    font-size: 22px;
+    padding: 15px 15px 0;
+}
+
+.configuracao p{
+    font-size: 15px;
+    padding: 10px 15px;
+}
+
+.configuracao a{
+    color: #ff002f;
+    font-weight: bold;
+    margin-top: auto;
+    padding: 15px;
+}
+
+.card-filme{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.card-filme .capaconfiguracao{
+    width: 170px;
+    flex-shrink: 0; 
+}
+
+/*RODAPÉ*/
+
+#rodape{
+    background-color: #071e3d;
+    text-align: center;
+    padding: 50px;
+}
+
+/*CELULAR e tablet*/
+
+@media (max-width: 900px){
+    #principal{
+        grid-template-columns: minmax(0, 1fr);
+        padding: 16px;
+    }
+
+    .caixa, .caixa2{
+        padding: 20px 16px;
+        border-right: 2px solid #0d2f5c;
+    }
+
+    .caixa2{
+        border-right-color: #e900a3;
+    }
+
+    .dentrocaixa{
+        padding: 0;
+    }
+
+    .dentrocaixa p{
+        text-align: left;
+    }
+
+    .lateral img, .lateral2 img{
+        width: 100%;
+        max-width: 100%;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 600px){
+    #area-cabecalho{
+        position: static;
+        flex-direction: column;
+        gap: 8px;
+        padding: 12px;
+    }
+
+    #area-cabecalho .menu{
+        justify-content: center;
+        gap: 4px 16px;
+    }
+
+    .menu a{
+        padding: 8px 0;
+    }
+
+    .capaconfiguracao{
+        width: calc(50% - 10px);
+        height: auto;
+        aspect-ratio: 2 / 3;
+    }
+
+    .card{
+        padding: 18px;
+        scroll-margin-top: 10px;
+    }
+
+    #rodape{
+        padding: 30px 16px;
+    }
+
+    .card-filme{
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+
+.caixa, .caixa2{
+    position: relative;
+    z-index: 1;
+}
